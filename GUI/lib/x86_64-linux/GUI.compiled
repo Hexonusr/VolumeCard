@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="/usr/bin/fpc" Date="1625802185"/>
+  <Params Value="-MObjFPC -Scghi -Cg -O1 -gw3 -gl -l -vewnhibq -Fi/home/danil/Arduino/VolumeCard/GUI/lib/x86_64-linux -Fu/home/danil/Arduino/VolumeCard/GUI/ -Fu/usr/share/lazarus/4.8.0/lcl/units/x86_64-linux/gtk2 -Fu/usr/share/lazarus/4.8.0/lcl/units/x86_64-linux -Fu/usr/share/lazarus/4.8.0/components/freetype/lib/x86_64-linux -Fu/usr/share/lazarus/4.8.0/components/lazutils/lib/x86_64-linux -Fu/usr/share/lazarus/4.8.0/packager/units/x86_64-linux -FU/home/danil/Arduino/VolumeCard/GUI/lib/x86_64-linux/ -FE/home/danil/Arduino/VolumeCard/GUI/ -o/home/danil/Arduino/VolumeCard/GUI/GUI -dLCL -dLCLgtk2 GUI.lpr"/>
+</CONFIG>
