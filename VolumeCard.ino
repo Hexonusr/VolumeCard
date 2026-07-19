@@ -11,12 +11,12 @@ void setup() {
 }
 
 void loop() {
-  set_volume(VAL);  
-  mute(BUTTON);
+  set_volume();  
+  mute();
 }
 
-void set_volume(int volume_pin) {                                 //Function for volume regulation
-  int volume = map(analogRead(volume_pin), 0, 1023, 0, 100);      //Change potentiomrter readings to 0-100 range
+void set_volume(void) {                                 //Function for volume regulation
+  int volume = map(analogRead(VAL), 0, 1023, 0, 100);      //Change potentiomrter readings to 0-100 range
   int trashhold = 2;                                              //Trasholdfor debouncing
 
   if (abs(volume - lastValue) >= trashhold) {                     //Debouncing potentiometr and wil ssend value only after changing pot's position
@@ -26,10 +26,10 @@ void set_volume(int volume_pin) {                                 //Function for
   }
 }
 
-void mute(int button_pin) {                                                         //Mute button function
+void mute(void) {                                                         //Mute button function
   static bool flag = 1;                                                             //Flag for one-off button trigger 
   static bool mute_flag = 1;                                                        //Flag formuting
-  bool button_signal = !digitalRead(button_pin);                                    //Reading button signal
+  bool button_signal = !digitalRead(BUTTON);                                    //Reading button signal
 
   if (button_signal && flag) {                                                      //If button pressed for first time - mute; for second time - unmute  
     (mute_flag) ? Serial.println("0%") : Serial.println(String(lastValue) + "%");
