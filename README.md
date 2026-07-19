@@ -19,13 +19,19 @@ Requirements:
     ```ino
     #define VAL A0       //Defines input source for volume regulator
     ```
- 3. Upload sketch to the Arduino;
- 4. Open project folder in terminal;
- 5. Make `volume_control.sh` file executable:
+ 3. Wire button to +5V Arduino pin.
+ 
+    NOTE: button input port by default is 5. To change it change the very fist line of `VolumeCard.ino` file: 
+    ```ino
+    #define BUTTON 5     //Input source for mute button
+    ```   
+ 4. Upload sketch to the Arduino;
+ 5. Open project folder in terminal;
+ 6. Make `volume_control.sh` file executable:
     ```bash
     chmod +x volume_control.sh
     ```
- 6. Run script:
+ 7. Run script:
     ```bash
     volume_control.sh
     ```
